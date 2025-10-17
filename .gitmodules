@@ -1,0 +1,3 @@
+[submodule "submodule/bigquery"]
+	path = submodule/bigquery
+	url = ../../internal/submodule/bigquery.git
